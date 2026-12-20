@@ -20,7 +20,7 @@
     "body": null,
     "contentType": "text/plain",
     "auth": {
-      "currentAuthType": "NO_AUTH",
+      "currentAuthType": "INHERIT",
       "authConfigStore": {}
     }
   }
