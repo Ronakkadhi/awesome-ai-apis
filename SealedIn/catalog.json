@@ -1,0 +1,27 @@
+{
+  "name": "SealedIn Public Model Catalog",
+  "request": {
+    "type": "http",
+    "url": "https://api.sealedin.ai/v1/catalog",
+    "scripts": {
+      "preRequest": "",
+      "postResponse": ""
+    },
+    "method": "GET",
+    "queryParams": [],
+    "headers": [
+      {
+        "id": 1,
+        "key": "Accept",
+        "value": "application/json",
+        "isEnabled": true
+      }
+    ],
+    "body": null,
+    "contentType": "text/plain",
+    "auth": {
+      "currentAuthType": "INHERIT",
+      "authConfigStore": {}
+    }
+  }
+}
