@@ -1,0 +1,44 @@
+{
+  "name": "Retrieve an existing Seedance task",
+  "request": {
+    "type": "http",
+    "url": "{{ACE_DATA_CLOUD_BASE_URL}}/seedance/tasks",
+    "scripts": {
+      "preRequest": "",
+      "postResponse": ""
+    },
+    "method": "POST",
+    "queryParams": [],
+    "headers": [
+      {
+        "id": 1,
+        "key": "Authorization",
+        "value": "Bearer {{ACE_DATA_CLOUD_API_KEY}}",
+        "isEnabled": true
+      },
+      {
+        "id": 2,
+        "key": "Content-Type",
+        "value": "application/json",
+        "isEnabled": true
+      },
+      {
+        "id": 3,
+        "key": "Accept",
+        "value": "application/json",
+        "isEnabled": true
+      }
+    ],
+    "body": "{\n  \"action\": \"retrieve\",\n  \"id\": \"{{SEEDANCE_TASK_ID}}\"\n}",
+    "bodyContainer": {
+      "text": "{\n  \"action\": \"retrieve\",\n  \"id\": \"{{SEEDANCE_TASK_ID}}\"\n}",
+      "form": [],
+      "multipartForm": []
+    },
+    "contentType": "application/json",
+    "auth": {
+      "currentAuthType": "INHERIT",
+      "authConfigStore": {}
+    }
+  }
+}
