@@ -1,0 +1,20 @@
+{
+  "ACE_DATA_CLOUD_API_KEY": {
+    "value": "",
+    "type": "string",
+    "id": 0,
+    "isSecret": true
+  },
+  "ACE_DATA_CLOUD_BASE_URL": {
+    "value": "https://api.acedata.cloud",
+    "type": "string",
+    "id": 1,
+    "isSecret": false
+  },
+  "SEEDANCE_TASK_ID": {
+    "value": "",
+    "type": "string",
+    "id": 2,
+    "isSecret": false
+  }
+}
