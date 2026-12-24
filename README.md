@@ -47,6 +47,7 @@ Skip the API documentation hunt. This repo provides:
 | OpenAI Audio (Text-to-Speech) | OpenAI | Text-to-Speech | [Docs](https://platform.openai.com/docs/api-reference/audio) |
 | OpenAI (GPT-3.5 family) | OpenAI | Multimodal Chat | [Docs](https://platform.openai.com/docs/models/gpt-4o) |
 | OpenAI Image Edits | OpenAI | Image Edit | [Docs](https://platform.openai.com/docs/api-reference/images/createEdit) |
+| MartLLM (List Models, Quote) | MartLLM | Image/Video/Audio price quote | [Docs](https://martllm.com/docs) |
 | OpenAI Image Variations | OpenAI | Image Variation | [Docs](https://platform.openai.com/docs/api-reference/images/createVariation) |
 | Anthropic (Claude Messages) | Anthropic | Text/Chat LLM | [Docs](https://docs.anthropic.com/en/api/messages) |
 | Google Gemini - Text generation | Gemini | Multimodal LLM | [Docs](https://ai.google.dev/api/rest) |

@@ -1,0 +1,20 @@
+{
+  "MARTLLM_API_KEY": {
+    "value": "your-api-key",
+    "type": "string",
+    "id": 0,
+    "isSecret": false
+  },
+  "MARTLLM_BASE_URL": {
+    "value": "https://api.martllm.com",
+    "type": "string",
+    "id": 1,
+    "isSecret": false
+  },
+  "MARTLLM_IMAGE_MODEL": {
+    "value": "black-forest-labs/flux-2-flash-text-to-image",
+    "type": "string",
+    "id": 2,
+    "isSecret": false
+  }
+}
