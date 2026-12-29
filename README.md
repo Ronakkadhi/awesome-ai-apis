@@ -53,6 +53,7 @@ Skip the API documentation hunt. This repo provides:
 | Google Gemini (Vision) | Gemini | Multimodal Chat | [Docs](https://ai.google.dev/gemini-api/docs/vision) |
 | Google Gemini - Speech generation | Gemini | Multimodal LLM | [Docs](https://ai.google.dev/api/rest) |
 | OpenRouter (Router over many LLMs) | OpenRouter | Aggregator | [Docs](https://openrouter.ai/docs) |
+| Vooqi API (伍六七API) | Vooqi (third-party gateway) | Paid multi-model aggregator | [Docs](https://vooqi.xyz/docs/#first-request) |
 | OpenAI GPT oss 120b | OpenRouter | Text Generation | [Docs](https://openrouter.ai/docs) |
 | OpenAI GPT oss 20b | OpenRouter | Text Generation | [Docs](https://openrouter.ai/docs) |
 | Groq (OpenAI-compatible) | Groq | Text/Chat LLM | [Docs](https://console.groq.com/docs/quickstart) |
