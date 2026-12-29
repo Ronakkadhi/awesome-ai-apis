@@ -1,0 +1,38 @@
+{
+  "name": "Vooqi Chat Completions",
+  "request": {
+    "type": "http",
+    "url": "{{VOOQI_BASE_URL}}/chat/completions",
+    "scripts": {
+      "preRequest": "",
+      "postResponse": ""
+    },
+    "method": "POST",
+    "queryParams": [],
+    "headers": [
+      {
+        "id": 1,
+        "key": "Authorization",
+        "value": "Bearer {{VOOQI_API_KEY}}",
+        "isEnabled": true
+      },
+      {
+        "id": 2,
+        "key": "Content-Type",
+        "value": "application/json",
+        "isEnabled": true
+      }
+    ],
+    "body": "{\n  \"model\": \"{{VOOQI_MODEL}}\",\n  \"messages\": [\n    {\n      \"role\": \"user\",\n      \"content\": \"只回复 OK\"\n    }\n  ],\n  \"stream\": false\n}",
+    "bodyContainer": {
+      "text": "{\n  \"model\": \"{{VOOQI_MODEL}}\",\n  \"messages\": [\n    {\n      \"role\": \"user\",\n      \"content\": \"只回复 OK\"\n    }\n  ],\n  \"stream\": false\n}",
+      "form": [],
+      "multipartForm": []
+    },
+    "contentType": "application/json",
+    "auth": {
+      "currentAuthType": "INHERIT",
+      "authConfigStore": {}
+    }
+  }
+}
