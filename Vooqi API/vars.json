@@ -1,0 +1,20 @@
+{
+  "VOOQI_API_KEY": {
+    "value": "",
+    "type": "string",
+    "id": 0,
+    "isSecret": true
+  },
+  "VOOQI_BASE_URL": {
+    "value": "https://vooqi.xyz/v1",
+    "type": "string",
+    "id": 1,
+    "isSecret": false
+  },
+  "VOOQI_MODEL": {
+    "value": "YOUR_KEY_VISIBLE_MODEL_ID",
+    "type": "string",
+    "id": 2,
+    "isSecret": false
+  }
+}
